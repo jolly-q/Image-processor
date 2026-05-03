@@ -1,0 +1,26 @@
+add_executable(
+    image_processor
+    image_processor.cpp
+    app/app.cpp
+    app/app.h
+    factory/fabric.cpp
+    factory/fabric.h
+    parser/parser.cpp
+    parser/parser.h
+    filters/filters.cpp
+    filters/filters.h
+    filters/linear_filters.cpp
+    filters/linear_filters.h
+    i_o/bmp_io.cpp
+    i_o/bmp_io.h
+    i_o/image.cpp
+    i_o/image.h
+)
+
+target_include_directories(
+    image_processor
+    PRIVATE
+        .
+        filters
+        i_o
+)
